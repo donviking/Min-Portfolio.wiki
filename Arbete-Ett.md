@@ -3,4 +3,4 @@ Jag var delaktig i att skapa en prototyp för en app. Denna app döpte vi till L
 
 I detta projekt tycker jag att jag visar upp min förståelse för hur man ska till väga i skapandet av en app. Då jag använder mig av marknadsundersökning för att göra appen så effektiv som möjligt. 
 
-Länk ...
+[]()
